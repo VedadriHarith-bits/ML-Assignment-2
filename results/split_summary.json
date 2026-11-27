@@ -1,0 +1,14 @@
+{
+  "random_state": 42,
+  "test_size": 0.2,
+  "train_rows": 39032,
+  "test_rows": 9758,
+  "train_class_distribution": {
+    "<=50K": 76.06,
+    ">50K": 23.94
+  },
+  "test_class_distribution": {
+    "<=50K": 76.06,
+    ">50K": 23.94
+  }
+}

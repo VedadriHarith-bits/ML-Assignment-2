@@ -1,0 +1,4 @@
+Dataset: Adult (Census Income)
+Source: UCI Machine Learning Repository, https://archive.ics.uci.edu/dataset/2/adult
+The archive contains the original adult.data and adult.test files. The project combines both labelled files before its own stratified 80:20 split.
+Reference: Becker, B. & Kohavi, R. (1996). Adult. UCI Machine Learning Repository. https://doi.org/10.24432/C5XW20

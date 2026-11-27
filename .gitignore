@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+# Keep generated deliverables in Git (test_data.csv, results/, model/*.joblib).

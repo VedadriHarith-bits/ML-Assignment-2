@@ -1,0 +1,6 @@
+Model,Observation
+Logistic Regression,"Accuracy=0.852, AUC=0.908, F1=0.662, MCC=0.572; precision is higher than recall, so the model is more selective when predicting the >50K class."
+Decision Tree,"Accuracy=0.834, AUC=0.791, F1=0.630, MCC=0.526; precision is higher than recall, so the model is more selective when predicting the >50K class."
+K-Nearest Neighbors,"Accuracy=0.839, AUC=0.867, F1=0.644, MCC=0.542; precision is higher than recall, so the model is more selective when predicting the >50K class."
+Naive Bayes,"Accuracy=0.599, AUC=0.817, F1=0.527, MCC=0.374; recall is higher than precision, so it identifies more >50K cases but also makes more false-positive predictions."
+Random Forest,"Accuracy=0.867, AUC=0.921, F1=0.693, MCC=0.615; precision is higher than recall, so the model is more selective when predicting the >50K class."
