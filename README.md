@@ -21,7 +21,7 @@ The two official source files are combined before a fresh stratified 80:20 split
 
 ## 3. GitHub repository link
 
-**Repository URL:** `PASTE_YOUR_GITHUB_REPOSITORY_URL_HERE`
+**Repository URL:** `https://github.com/VedadriHarith-bits/ML-Assignment-2`
 
 The repository should include the complete source code, `requirements.txt`, this `README.md`, `data/adult.zip` (the original UCI data archive), `test_data.csv`, five compressed saved model files, and the generated result graphs/tables. Commit your own incremental work and confirm that the repository is public or accessible to the evaluator.
 
